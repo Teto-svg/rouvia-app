@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   ROUVIA DESIGN SYSTEM — TAMM-INSPIRED GOVERNMENT-GRADE DEPTH TOKENS
+   Brand Identity: Brand Navy (#0B1F3A) + Safe Green (#5F9560) + Critical (#DC2626)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --brand-navy: #0B1F3A;
+  --brand-navy-strong: #061529;
+  --brand-navy-grad: linear-gradient(180deg, #14325B 0%, #0B1F3A 100%);
+  --brand-navy-hero: linear-gradient(135deg, #0D2546 0%, #0B1F3A 55%, #123359 100%);
+  --brand-accent: #0B1F3A;
+  --brand-accent-contrast: #FFFFFF;
+
+  --safe-green: #5F9560;
+  --safe-green-grad: linear-gradient(180deg, #6BA46C 0%, #4E824F 100%);
+  --safe-green-hover: #4E7E4F;
+  --safe-green-soft: rgba(95, 149, 96, 0.11);
+  --safe-green-border: rgba(95, 149, 96, 0.34);
+  --safe-green-text: #2C5E2D;
+
+  /* Layered Studio & App Surfaces */
+  --studio-bg: #E9EFF6;
+  --studio-bg-grad: radial-gradient(circle at 18% 0%, rgba(95, 149, 96, 0.09) 0%, transparent 45%),
+    radial-gradient(circle at 85% 12%, rgba(11, 31, 58, 0.08) 0%, transparent 45%),
+    linear-gradient(180deg, #F1F5FA 0%, #E6EDF5 100%);
+  --studio-card: #FFFFFF;
+  --studio-card-alt: #F7FAFD;
+
+  --app-bg: #F3F6FA;
+  --app-bg-grad: radial-gradient(circle at 50% -10%, rgba(95, 149, 96, 0.08) 0%, transparent 45%),
+    linear-gradient(180deg, #F7FAFC 0%, #EEF3F8 100%);
+  --surface: #FFFFFF;
+  --surface-elevated: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --surface-hover: #E5ECF4;
+  --glass-surface: rgba(255, 255, 255, 0.84);
+
+  /* Typography & Borders */
+  --text-primary: #0B192C;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --border: rgba(15, 23, 42, 0.085);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  /* Semantic & Severity Tokens */
+  --sev-critical: #DC2626;
+  --sev-critical-grad: linear-gradient(180deg, #EF4444 0%, #DC2626 100%);
+  --sev-critical-soft: rgba(220, 38, 38, 0.09);
+  --sev-critical-border: rgba(220, 38, 38, 0.28);
+  --sev-high: #EA580C;
+  --sev-high-soft: rgba(234, 88, 12, 0.1);
+  --sev-high-border: rgba(234, 88, 12, 0.28);
+  --sev-medium: #D97706;
+  --sev-medium-soft: rgba(217, 119, 6, 0.1);
+  --sev-medium-border: rgba(217, 119, 6, 0.28);
+  --info: #2563EB;
+  --info-soft: rgba(37, 99, 235, 0.09);
+  --info-border: rgba(37, 99, 235, 0.26);
+
+  /* Map Canvas */
+  --map-land: #E5EDF6;
+  --map-road: #FFFFFF;
+  --map-park: #D4E9D5;
+  --map-water: #CBE0F5;
+
+  /* 3D Depth Shadows & Phone Frame */
+  --phone-bezel: #0B1F3A;
+  --phone-bezel-border: #334A6C;
+  --shadow-sm: 0 1px 2px rgba(11, 31, 58, 0.05), 0 1px 3px rgba(11, 31, 58, 0.04);
+  --shadow-card: 0 2px 6px rgba(11, 31, 58, 0.04), 0 10px 24px -6px rgba(11, 31, 58, 0.08);
+  --shadow-elevated: 0 10px 30px -6px rgba(11, 31, 58, 0.16), 0 4px 10px -2px rgba(11, 31, 58, 0.06);
+  --shadow-btn-navy: 0 4px 12px rgba(11, 31, 58, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --shadow-btn-green: 0 4px 14px rgba(95, 149, 96, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --toast-bg: rgba(11, 31, 58, 0.94);
+  --toast-text: #FFFFFF;
+
+  /* Splash Specific */
+  --splash-bg: radial-gradient(circle at 50% 35%, rgba(95, 149, 96, 0.14) 0%, transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(11, 31, 58, 0.08) 0%, transparent 50%),
+    linear-gradient(160deg, #FBFDFE 0%, #EDF2F8 100%);
+  --splash-glow: rgba(95, 149, 96, 0.22);
+}
+
+[data-theme="dark"] {
+  --brand-navy: #0B1F3A;
+  --brand-navy-strong: #050E1C;
+  --brand-navy-grad: linear-gradient(180deg, #1B3B66 0%, #0E2444 100%);
+  --brand-navy-hero: linear-gradient(135deg, #132C4E 0%, #0A1B33 60%, #0E2848 100%);
+  --brand-accent: #3B82F6;
+  --brand-accent-contrast: #FFFFFF;
+
+  --safe-green: #5F9560;
+  --safe-green-grad: linear-gradient(180deg, #6EA86F 0%, #528453 100%);
+  --safe-green-hover: #6EA76F;
+  --safe-green-soft: rgba(95, 149, 96, 0.17);
+  --safe-green-border: rgba(110, 167, 111, 0.38);
+  --safe-green-text: #86EFAC;
+
+  /* Layered Studio & App Surfaces */
+  --studio-bg: #060C16;
+  --studio-bg-grad: radial-gradient(circle at 18% 0%, rgba(95, 149, 96, 0.09) 0%, transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(37, 99, 235, 0.09) 0%, transparent 45%),
+    linear-gradient(180deg, #08101E 0%, #050A13 100%);
+  --studio-card: #0E1828;
+  --studio-card-alt: #142238;
+
+  --app-bg: #091220;
+  --app-bg-grad: radial-gradient(circle at 50% -10%, rgba(95, 149, 96, 0.12) 0%, transparent 45%),
+    linear-gradient(180deg, #0B1628 0%, #08101D 100%);
+  --surface: #111E32;
+  --surface-elevated: #172740;
+  --surface-muted: #182841;
+  --surface-hover: #213554;
+  --glass-surface: rgba(15, 27, 46, 0.84);
+
+  /* Typography & Borders */
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.25);
+  --highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* Semantic & Severity Tokens */
+  --sev-critical: #F87171;
+  --sev-critical-grad: linear-gradient(180deg, #EF4444 0%, #B91C1C 100%);
+  --sev-critical-soft: rgba(239, 68, 68, 0.15);
+  --sev-critical-border: rgba(248, 113, 113, 0.34);
+  --sev-high: #FB923C;
+  --sev-high-soft: rgba(249, 115, 22, 0.16);
+  --sev-high-border: rgba(251, 146, 60, 0.34);
+  --sev-medium: #FBBF24;
+  --sev-medium-soft: rgba(245, 158, 11, 0.15);
+  --sev-medium-border: rgba(251, 191, 36, 0.34);
+  --info: #60A5FA;
+  --info-soft: rgba(59, 130, 246, 0.16);
+  --info-border: rgba(96, 165, 250, 0.34);
+
+  /* Map Canvas */
+  --map-land: #0D192B;
+  --map-road: #243652;
+  --map-park: #153127;
+  --map-water: #102945;
+
+  /* 3D Depth Shadows & Phone Frame */
+  --phone-bezel: #040A14;
+  --phone-bezel-border: #1E2E47;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.36), 0 12px 28px -8px rgba(0, 0, 0, 0.45);
+  --shadow-elevated: 0 14px 36px -6px rgba(0, 0, 0, 0.65);
+  --shadow-btn-navy: 0 4px 14px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --shadow-btn-green: 0 4px 16px rgba(95, 149, 96, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  --toast-bg: rgba(23, 39, 64, 0.95);
+  --toast-text: #F8FAFC;
+
+  /* Splash Specific */
+  --splash-bg: radial-gradient(circle at 50% 35%, rgba(95, 149, 96, 0.2) 0%, transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(59, 130, 246, 0.12) 0%, transparent 50%),
+    linear-gradient(160deg, #06101F 0%, #0B1F3A 55%, #071222 100%);
+  --splash-glow: rgba(95, 149, 96, 0.32);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--studio-bg-grad);
+  background-color: var(--studio-bg);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Reusable 3D Depth & Glass Surface Utilities */
+.rouvia-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card), var(--highlight-inset);
+}
+
+.rouvia-card-muted {
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.rouvia-glass {
+  background-color: var(--glass-surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.rouvia-btn-navy {
+  background: var(--brand-navy-grad);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-btn-navy);
+}
+
+.rouvia-btn-green {
+  background: var(--safe-green-grad);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-btn-green);
+}
+
+.phone-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+}
+
+.pulse-ring {
+  animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes scanBeam {
+  0% { transform: translateY(-10%); opacity: 0.2; }
+  50% { transform: translateY(150px); opacity: 0.9; }
+  100% { transform: translateY(-10%); opacity: 0.2; }
+}
+
+.ai-scan-beam {
+  animation: scanBeam 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-ring,
+  .ai-scan-beam {
+    animation: none;
+  }
+}
